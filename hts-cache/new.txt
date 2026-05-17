@@ -1,0 +1,3 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+15:01:52	199/199	---MCZ	200	added ('OK')	text/plain	date:Sat,%2016%20May%202026%2018:01:52%20GMT	https://franquia.jundia.com.br/robots.txt		(from )
+15:01:53	226650/226650	---MCZ	200	added ('OK')	text/html	date:Sat,%2016%20May%202026%2018:01:52%20GMT	https://franquia.jundia.com.br/	/Users/joaopedrosilvamoreira/Desktop/meu-site/franquia.jundia.com.br/index.html	(from )

@@ -1,0 +1,11 @@
+HTTrack3.49-2 launched on Sat, 16 May 2026 15:01:51 at https://franquia.jundia.com.br
+(httrack https://franquia.jundia.com.br -O /Users/joaopedrosilvamoreira/Desktop/meu-site )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+
+HTTrack Website Copier/3.49-2 mirror complete in 2 seconds : 2 links scanned, 1 files written (226650 bytes overall) [30354 bytes received at 15177 bytes/sec], 226849 bytes transferred using HTTP compression in 2 files, ratio 12%
+(No errors, 0 warnings, 0 messages)

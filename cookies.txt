@@ -1,0 +1,6 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+franquia.jundia.com.br	TRUE	/	FALSE	1999999999	__cf_bm	NsdTVkOGy6JniClMGk0jm8PtV6xHn_54tnljXfX47gE-1778954512.134765-1.0.1.1-aMKjd7l0Fzgg1O5JQsjTB8vLOdcVfqeavSKMgo8yv1hpkYkGBPKhru.HyYFJIoVc5QjGgFuoAzoVtz3NQsz8XXvVR25Fzf.uA13M6hBzrlFEflLtCXwFRemjY.N7Ws7G
+franquia.jundia.com.br	TRUE	/	FALSE	1999999999	gpages_user	%7B%22ip%22%3A%222804%3A1b3%3A6603%3A7f48%3A9cf%3A8727%3A43c1%3A83a9%22%2C%22agent%22%3A%22Mozilla%2F4.5%20(compatible%3B%20HTTrack%203.0x%3B%20Windows%2098)%22%2C%22country%22%3A%22BR%22%2C%22state%22%3A%22SP%22%2C%22city%22%3A%22Campinas%22%2C%22eId%22%3A%22GPages.2ove1778954512718%22%2C%22fbp%22%3A%22%22%2C%22fbc%22%3A%22%22%7D
+franquia.jundia.com.br	TRUE	/	FALSE	1999999999	SameSite	Lax
+
